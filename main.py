@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write the entry text to entry.txt.
 
-Entry for make.fun's "Cat Hotel Review: One Line, No Mercy": Real review structure with escalating specifics (box suite, pspsps room service, sink spa) and a dry final verdict on the sunbeam - the no-mercy tone a cat would actually leave.
+Entry for make.fun's "Cat Hotel Review": a real review structure with
+escalating specifics - box suite, pspsps room service, sink spa - and
+a dry final verdict on the sunbeam.
 Deterministic: a fixed text, no network, no randomness, no clock.
 """
 import os
